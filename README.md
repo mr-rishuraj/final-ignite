@@ -1,18 +1,16 @@
-# IGNITE 2026 — Global Innovation Summit (Dubai)
-
-> *Built for PIEDS × BITS Pilani, founders, VCs, and 58 Vercel deployments that definitely didn't happen at 3 AM.*
+# IGNITE 2026 (PIEDS x BITS Pilani)
 
 **Live:** [ignite.pieds-st.in](https://ignite.pieds-st.in)
 
-Official web platform for **IGNITE 2026** by **PIEDS, BITS Pilani** — showcasing speakers, sponsors, investor opportunities, and a full Supabase-backed application flow (`/apply` + `/api/apply`).
+Official website for IGNITE 2026, the Global Innovation Summit in Dubai organized by PIEDS, BITS Pilani. Built for founders, VCs, speakers, and sponsors, with an application flow backed by Supabase (`/apply` and `/api/apply`).
 
 ## Tech Stack
 
 - Next.js 16 (App Router), React 18, Tailwind CSS v4
-- Supabase (`@supabase/supabase-js`) for applicant submissions
-- `react-simple-maps` for interactive global geography visuals
+- Supabase (`@supabase/supabase-js`)
+- `react-simple-maps`
 
-## Getting Started
+## Running Locally
 
 ```bash
 npm install
